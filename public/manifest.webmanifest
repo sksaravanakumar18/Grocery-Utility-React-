@@ -1,0 +1,17 @@
+{
+  "name": "Grocery Management",
+  "short_name": "Grocery",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#2563eb",
+  "description": "Lightweight grocery management with JSON storage and price analytics.",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "128x128",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

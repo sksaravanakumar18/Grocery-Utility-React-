@@ -1,0 +1,538 @@
+{
+  "meta": {
+    "version": "6.0",
+    "currency": "INR",
+    "language": "ta-IN"
+  },
+  "unitConfig": {
+    "weight": {
+      "baseUnit": "kg",
+      "units": {
+        "kg": 1,
+        "gram": 0.001
+      }
+    },
+    "liquid": {
+      "baseUnit": "litre",
+      "units": {
+        "litre": 1,
+        "ml": 0.001
+      }
+    },
+    "count": {
+      "baseUnit": "piece",
+      "units": {
+        "piece": 1,
+        "packet": 1
+      }
+    }
+  },
+  "categories": [
+    {
+      "id": "cat-grains",
+      "name": "அரிசி, மாவு & தானியங்கள்",
+      "order": 1,
+      "items": [
+        {
+          "id": "kalyana-raja-arisi",
+          "name": "கல்யாண ராஜா அரிசி",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "raw-rice",
+          "name": "பச்சரிசி",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "idli-rice",
+          "name": "இட்லி அரிசி",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "basmati-rice",
+          "name": "பாஸ்மதி அரிசி",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "seeraga-samba",
+          "name": "சீரக சம்பா அரிசி",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "ragi",
+          "name": "ராகி",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "kambu",
+          "name": "கம்பு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "cholam",
+          "name": "சோளம்",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "white-ravai",
+          "name": "வெள்ளை ரவை",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "godhumai-ravai",
+          "name": "கோதுமை ரவை",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "maida",
+          "name": "மைதா மாவு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "wheat-flour",
+          "name": "கோதுமை மாவு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "aval",
+          "name": "அவல்",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "oats",
+          "name": "ஓட்ஸ்",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "corn-flour",
+          "name": "கார்ன் பிளவர்",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        }
+      ]
+    },
+    {
+      "id": "cat-pulses",
+      "name": "பருப்பு & பயறு வகைகள்",
+      "order": 2,
+      "items": [
+        {
+          "id": "thuvaram-paruppu",
+          "name": "துவரம் பருப்பு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "ulundhu",
+          "name": "உளுந்து",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "pasiparuppu",
+          "name": "பாசிப்பருப்பு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "kadalai-paruppu",
+          "name": "கடலை பருப்பு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "pachai-payaru",
+          "name": "பச்சை பயறு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "kollu",
+          "name": "கொள்ளு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "thattai-payaru",
+          "name": "தட்டைப்பயறு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "verkadalai",
+          "name": "வேர்கடலை",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "pattani",
+          "name": "பட்டாணி",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "vellai-sundal",
+          "name": "வெள்ளை சுண்டல்",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "karuppu-sundal",
+          "name": "கருப்பு சுண்டல்",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "pottu-kadalai",
+          "name": "பொட்டுக்கடலை",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "verkadalai-roasted",
+          "name": "வறுத்த வேர்கடலை",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        }
+      ]
+    },
+    {
+      "id": "cat-spices",
+      "name": "மசாலா & வாசனைப்பொருட்கள்",
+      "order": 3,
+      "items": [
+        {
+          "id": "kadugu",
+          "name": "கடுகு",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "seeragam",
+          "name": "சீரகம்",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "milagu",
+          "name": "மிளகு",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "vendhayam",
+          "name": "வெந்தயம்",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "pattai",
+          "name": "பட்டை",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "elakkai",
+          "name": "ஏலக்காய்",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "annachi-poo",
+          "name": "அன்னாசி பூ",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "kasakasa",
+          "name": "கசகசா",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "omam",
+          "name": "ஓமம்",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "biryani-ilai",
+          "name": "பிரியாணி இலை",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "sukku",
+          "name": "சுக்கு",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "varamilagai",
+          "name": "வரமிளகாய்",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "perungayam",
+          "name": "LG பெருங்காயம்",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "manjal-podi",
+          "name": "Aachi மஞ்சள் தூள்",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "milagai-podi",
+          "name": "Shakthi மிளகாய் தூள்",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "malli-podi",
+          "name": "மல்லி தூள்",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "garam-masala",
+          "name": "Aachi கரம் மசாலா",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "sambar-podi",
+          "name": "Shakthi சாம்பார் பொடி",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "rasam-podi",
+          "name": "Shakthi ரசம் பொடி",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "puli",
+          "name": "புளி",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "chicken-masala",
+          "name": "Aachi சிக்கன் மசாலா",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "chicken-65-masala",
+          "name": "JP சிக்கன் 65 மசாலா",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        },
+        {
+          "id": "karpuram",
+          "name": "கற்பூரம்",
+          "measurementType": "weight",
+          "defaultUnit": "gram"
+        }
+      ]
+    },
+    {
+      "id": "cat-oils",
+      "name": "எண்ணெய் & திரவப் பொருட்கள்",
+      "order": 4,
+      "items": [
+        {
+          "id": "sunflower-oil",
+          "name": "சூரியகாந்தி எண்ணெய்",
+          "measurementType": "liquid",
+          "defaultUnit": "litre"
+        },
+        {
+          "id": "groundnut-oil",
+          "name": "கடலை எண்ணெய்",
+          "measurementType": "liquid",
+          "defaultUnit": "litre"
+        },
+        {
+          "id": "coconut-oil",
+          "name": "தேங்காய் எண்ணெய்",
+          "measurementType": "liquid",
+          "defaultUnit": "litre"
+        },
+        {
+          "id": "nallennai",
+          "name": "நல்லெண்ணெய்",
+          "measurementType": "liquid",
+          "defaultUnit": "litre"
+        },
+        {
+          "id": "vinegar",
+          "name": "வினிகர்",
+          "measurementType": "liquid",
+          "defaultUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "cat-sweeteners",
+      "name": "உப்பு & இனிப்பு",
+      "order": 5,
+      "items": [
+        {
+          "id": "salt",
+          "name": "TATA உப்பு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "crystal-salt",
+          "name": "TATA Crystal உப்பு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "sugar",
+          "name": "சர்க்கரை",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "panangalkandu",
+          "name": "பனங்கற்கண்டு",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        }
+      ]
+    },
+    {
+      "id": "cat-dryfruits",
+      "name": "நட்ஸ் & உலர் பழங்கள்",
+      "order": 6,
+      "items": [
+        {
+          "id": "dates",
+          "name": "பேரீச்சம் பழம்",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "cashew",
+          "name": "முந்திரி",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "badam",
+          "name": "பாதாம்",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "pista",
+          "name": "பிஸ்தா",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "raisins",
+          "name": "திராட்சை",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        }
+      ]
+    },
+    {
+      "id": "cat-household",
+      "name": "வீட்டு & சலவை பொருட்கள்",
+      "order": 7,
+      "items": [ 
+        {
+          "id": "lux-soap",
+          "name": "லக்ஸ் சோப்பு",
+          "measurementType": "count",
+          "defaultUnit": "piece"
+        },
+        {
+          "id": "hamam-soap",
+          "name": "ஹமாம் சோப்பு",
+          "measurementType": "count",
+          "defaultUnit": "piece"
+        },
+        {
+          "id": "dove-soap",
+          "name": "Dove சோப்பு",
+          "measurementType": "count",
+          "defaultUnit": "piece"
+        },
+        {
+          "id": "himalaya-baby-soap",
+          "name": "ஹிமாலயா பேபி சோப்பு",
+          "measurementType": "count",
+          "defaultUnit": "piece"
+        },
+        {
+          "id": "himalaya-shampoo",
+          "name": "ஹிமாலயா ஷாம்பு",
+          "measurementType": "count",
+          "defaultUnit": "piece"
+        },
+        {
+          "id": "arasan-soap",
+          "name": "அரசன் சோப்பு",
+          "measurementType": "count",
+          "defaultUnit": "piece"
+        },
+        {
+          "id": "rin-soap",
+          "name": "ரின் சலவை சோப்பு",
+          "measurementType": "count",
+          "defaultUnit": "piece"
+        },
+        {
+          "id": "soap-powder",
+          "name": "சலவை பொடி",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "washing-powder",
+          "name": "வாஷிங் பவுடர்",
+          "measurementType": "weight",
+          "defaultUnit": "kg"
+        },
+        {
+          "id": "harpic",
+          "name": "ஹார்பிக்",
+          "measurementType": "count",
+          "defaultUnit": "piece"
+        },
+        {
+          "id": "dove-shampoo",
+          "name": "Dove ஷாம்பு",
+          "measurementType": "count",
+          "defaultUnit": "piece"
+        }
+      ]
+    }
+  ],
+  "orders": []
+}
